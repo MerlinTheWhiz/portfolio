@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 const Highlights = () => {
   const t = useTranslations("highlights");
   const highlights = [
-    { icon: Code2, value: 2, label: t("yearsExperience"), suffix: "+" },
+    { icon: Code2, value: 3, label: t("yearsExperience"), suffix: "+" },
     { icon: Rocket, value: 15, label: t("projectsDelivered"), suffix: "+" },
     { icon: Users, value: 10, label: t("happyClients"), suffix: "+" },
     { icon: Palette, value: Infinity, label: t("linesOfCode"), suffix: "∞" },
