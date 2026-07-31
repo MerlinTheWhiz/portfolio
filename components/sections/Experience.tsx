@@ -5,9 +5,18 @@ import ScrambleText from "@/components/ui/ScrambleText";
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 
+type ExperienceEntry = {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  description: string;
+  highlights: string[];
+};
+
 export default function ExperienceSection() {
   const t = useTranslations("experience");
-  const entries = t.raw("entries");
+  const entries = t.raw("entries") as ExperienceEntry[];
 
   const container = {
     hidden: {},
@@ -67,7 +76,7 @@ export default function ExperienceSection() {
           <div className="absolute lg:left-1/2 top-0 bottom-0 w-px bg-linear-to-b from-accent-primary text-accent-primary/50 via-accent-primtext-accent-primary/20 to-transparent" />
 
           <div className="space-y-12">
-            {entries.map((exp: any, index: number) => (
+            {entries.map((exp: ExperienceEntry, index: number) => (
               <motion.div
                 key={index}
                 className={`relative flex flex-col lg:flex-row gap-8 ${

@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "Un administrador de contraseñas de escritorio seguro, construido con Python y CustomTkinter. Almacena, gestiona y recupera tus contraseñas localmente con almacenamiento cifrado y una contraseña maestra que protege todo.",
+        "category": "Personal",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {

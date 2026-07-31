@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "Python और CustomTkinter के साथ बनाया गया एक सुरक्षित डेस्कटॉप पासवर्ड मैनेजर। एन्क्रिप्टेड स्टोरेज और एक मास्टर पासवर्ड के साथ अपने पासवर्ड को स्थानीय रूप से स्टोर, प्रबंधित और प्राप्त करें।",
+        "category": "निजी",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {

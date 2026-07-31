@@ -130,6 +130,12 @@
         "description": "A culturally-driven NFT marketplace spotlighting African digital art and creators, featuring curated collections, seamless wallet integration, and immersive animated UI.",
         "category": "Client",
         "tags": ["Next.js", "TypeScript", "Tailwind", "Framer Motion", "Web3"]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "A secure desktop password manager built with Python and CustomTkinter. Store, manage, and retrieve your passwords locally with encrypted storage and a master password protecting everything.",
+        "category": "Personal",
+        "tags": ["Python", "CustomTkinter", "Cryptography", "Pillow", "Pyperclip"]
       }
     },
     "categoryTabs": {

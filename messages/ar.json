@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "مدير كلمات مرور آمن لسطح المكتب مبني باستخدام Python وCustomTkinter. قم بتخزين وإدارة واسترجاع كلمات المرور الخاصة بك محليًا مع تخزين مشفر وكلمة مرور رئيسية تحمي كل شيء.",
+        "category": "شخصي",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {

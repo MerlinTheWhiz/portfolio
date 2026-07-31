@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "Um gerenciador de senhas de desktop seguro, construído com Python e CustomTkinter. Armazene, gerencie e recupere suas senhas localmente com armazenamento criptografado e uma senha-mestra protegendo tudo.",
+        "category": "Pessoal",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {

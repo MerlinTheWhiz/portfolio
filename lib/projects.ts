@@ -2,6 +2,7 @@ import mediaxis from "@/public/mediaxis.png";
 import portfolio from "@/public/portfolio.png";
 import cleanspark from "@/public/cleanspark.png";
 import blackfrica from "@/public/blackfrica.png";
+import passlock from "@/public/passlock.png";
 import { StaticImageData } from "next/image";
 
 export type ProjectCategory = "Personal" | "Client" | "Open Source";
@@ -66,5 +67,16 @@ export const projects: Project[] = [
     github: "https://github.com/MerlinTheWhiz/Blackfrica",
     featured: true,
     category: "Client",
+  },
+  {
+    id: 5,
+    title: "PassLock",
+    description:
+      "A secure desktop password manager built with Python and CustomTkinter. Store, manage, and retrieve your passwords locally with encrypted storage and a master password protecting everything.",
+    image: passlock,
+    tags: ["Python", "CustomTkinter", "Cryptography", "Pillow", "Pyperclip"],
+    link: "https://x.com/michael_anokam/status/1943747817857597874",
+    github: "https://github.com/MerlinTheWhiz/password-manager",
+    category: "Personal",
   },
 ];

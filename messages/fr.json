@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "Un gestionnaire de mots de passe de bureau sécurisé, construit avec Python et CustomTkinter. Stockez, gérez et récupérez vos mots de passe localement avec un stockage chiffré et un mot de passe maître qui protège le tout.",
+        "category": "Personnel",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {

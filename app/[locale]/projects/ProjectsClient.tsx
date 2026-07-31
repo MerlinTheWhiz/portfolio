@@ -14,6 +14,7 @@ const projectIdMap: Record<number, string> = {
   2: "portfolio",
   3: "cleanSpark",
   4: "blackfrica",
+  5: "passLock",
 };
 
 type FilterTab = "All" | ProjectCategory;

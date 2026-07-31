@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "Ein sicherer Desktop-Passwortmanager, gebaut mit Python und CustomTkinter. Speichern, verwalten und rufen Sie Ihre Passwörter lokal ab – mit verschlüsseltem Speicher und einem Master-Passwort, das alles schützt.",
+        "category": "Persönlich",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {

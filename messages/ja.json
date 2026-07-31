@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "PythonとCustomTkinterで構築した安全なデスクトップパスワードマネージャー。暗号化ストレージとマスターパスワードで全てを保護し、パスワードをローカルに保存・管理・取得できます。",
+        "category": "個人的",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {
