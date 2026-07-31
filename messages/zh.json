@@ -197,6 +197,18 @@
           "Framer Motion",
           "Web3"
         ]
+      },
+      "passLock": {
+        "title": "PassLock",
+        "description": "使用 Python 和 CustomTkinter 构建的安全桌面密码管理器。通过加密存储和主密码保护，在本地保存、管理和检索您的密码。",
+        "category": "个人的",
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {
