@@ -244,94 +244,29 @@
     "description": "Cronología de mi crecimiento reciente, los desafíos superados y los logros alcanzados a lo largo de mi carrera.",
     "entries": [
       {
-        "role": "Líder técnico",
-        "company": "BLACKfrica (Empresa emergente)",
-        "location": "Nigeria (Remoto)",
-        "period": "2026 - Present",
-        "description": "Creación de un producto mínimo viable (MVP) para un ecosistema descentralizado de modelaje de moda, con páginas de destino, estructura técnica y lógica de regalías NFT.",
+        "role": "Ingeniero de Software Freelance",
+        "company": "Autónomo",
+        "location": "Remoto",
+        "period": "2023 - Presente",
+        "description": "Entregando soluciones web de extremo a extremo para clientes, desde interfaces de producto hasta aplicaciones listas para producción, con enfoque en UX limpia, rendimiento e ingeniería confiable.",
         "highlights": [
-          "Arquitectura del MVP",
-          "Página de inicio",
-          "Monetización Web3",
-          "Hoja de ruta de características"
+          "Entrega Full-Stack",
+          "Proyectos de Clientes",
+          "UI de Producto",
+          "Desarrollo Integral"
         ]
       },
       {
-        "role": "Ingeniero de frontend",
-        "company": "Grainlify (Código abierto)",
+        "role": "Contribuidor Open Source",
+        "company": "Drips & GrantFox",
         "location": "Remoto",
-        "period": "2026",
-        "description": "Interfaz de usuario y funcionalidad mejoradas en Grainlify con diseño adaptable, diseño de panel de control e interacciones dinámicas con el ecosistema.",
+        "period": "2026 - Presente",
+        "description": "Contribuyendo al ecosistema open source de Stellar a través de Drips y GrantFox, aplicando experiencia en Rust y Soroban para construir y mejorar smart contracts, herramientas y funciones orientadas a desarrolladores.",
         "highlights": [
-          "Diseño del panel de control",
-          "Soluciones para héroes móviles",
-          "Brindis de perfil",
-          "Filtros de la tabla de clasificación"
-        ]
-      },
-      {
-        "role": "Ingeniero de frontend",
-        "company": "Remitwise (Código abierto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Diseñé y mejoré componentes y páginas de interfaz de usuario, centrándome en diseños adaptables, interacciones fluidas y una experiencia de usuario coherente.",
-        "highlights": [
-          "Información del destinatario",
-          "Estructura de diseño",
-          "Formulario UX",
-          "Coherencia en la experiencia de usuario"
-        ]
-      },
-      {
-        "role": "Ingeniero de frontend",
-        "company": "Stellar Wrap (Código abierto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Se ha añadido compatibilidad con múltiples redes, con conmutación fluida entre Mainnet y Testnet, llamadas a la API con reconocimiento de red y gestión de estado con tipado seguro.",
-        "highlights": [
-          "Alternar red",
-          "Llamadas a la API",
-          "Manipulación segura según el tipo",
-          "Estado de Zustand"
-        ]
-      },
-      {
-        "role": "Ingeniero de frontend",
-        "company": "CommitLabs (Código abierto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Se creó una sección principal adaptable con animaciones y se compuso la página del mercado de compromisos utilizando componentes existentes con estado a nivel de página.",
-        "highlights": [
-          "Sección de héroes",
-          "Página del mercado",
-          "Diseño adaptable",
-          "Fidelidad de Figma"
-        ]
-      },
-      {
-        "role": "Ingeniero de interfaz de usuario",
-        "company": "SkillSphere (Código abierto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Se implementó una biblioteca de componentes de interfaz de usuario reutilizable con soporte para modo oscuro y componentes escalables basados en propiedades para lograr un diseño coherente.",
-        "highlights": [
-          "Componentes de accesorios",
-          "Manejo de los Estados",
-          "Interfaz de usuario reutilizable",
-          "Compatibilidad con el modo oscuro"
-        ]
-      },
-      {
-        "role": "Ingeniero de frontend",
-        "company": "Stellar-Guilds (Código abierto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Diseñé y construí la interfaz de usuario de la página de inicio con secciones adaptables y un fondo de animación de partículas optimizado con conexiones dinámicas.",
-        "highlights": [
-          "Rendimiento optimizado",
-          "Animación de partículas",
-          "Interfaz de usuario adaptable",
-          "Animaciones fluidas"
+          "Rust",
+          "Soroban",
+          "Ecosistema Stellar",
+          "Smart Contracts"
         ]
       },
       {
