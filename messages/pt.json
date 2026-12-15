@@ -70,7 +70,7 @@
     "headingPrefix": "Focado em criar",
     "emphasizedWord": "impactante",
     "headingSuffix": "soluções",
-    "paragraph1": "Sou Michael Anokam, um engenheiro de software apaixonado por criar soluções inovadoras que geram impacto real. Com experiência em desenvolvimento full-stack, dou vida a ideias por meio de código elegante e design criterioso.",
+    "paragraph1": "Sou Michael Anokam, aka MerlinTheWhiz, um engenheiro de software apaixonado por criar soluções inovadoras que geram impacto real. Com experiência em desenvolvimento full-stack, dou vida a ideias por meio de código elegante e design criterioso.",
     "paragraph2": "Meu trabalho se concentra na criação de aplicações escaláveis, na otimização de desempenho e na entrega de experiências de usuário perfeitas. Acredito em escrever código que seja não apenas funcional, mas também de fácil manutenção, eficiente e preparado para o futuro."
   },
   "highlights": {
@@ -244,94 +244,29 @@
     "description": "Uma cronologia do meu crescimento recente, dos desafios superados e dos marcos alcançados ao longo da minha carreira.",
     "entries": [
       {
-        "role": "Líder Técnico",
-        "company": "BLACKfrica (Startup)",
-        "location": "Nigéria (Remoto)",
+        "role": "Engenheiro de Software Freelancer",
+        "company": "Autônomo",
+        "location": "Remoto",
+        "period": "2023 - Presente",
+        "description": "Entrega de soluções web de ponta a ponta para clientes, da interface do produto a aplicações prontas para produção, com foco em UX limpa, performance e engenharia confiável.",
+        "highlights": [
+          "Entrega Full-Stack",
+          "Projetos de Clientes",
+          "UI de Produto",
+          "Soluções Ponta a Ponta"
+        ]
+      },
+      {
+        "role": "Contribuidor Open Source",
+        "company": "Drips & GrantFox",
+        "location": "Remoto",
         "period": "2026 - Presente",
-        "description": "Construindo um MVP para um ecossistema descentralizado de modelos de moda com páginas de destino, estrutura técnica e lógica de royalties de NFTs.",
+        "description": "Contribuindo para o ecossistema open source da Stellar por meio do Drips e GrantFox, aplicando expertise em Rust e Soroban para construir e melhorar smart contracts, ferramentas e recursos voltados para desenvolvedores.",
         "highlights": [
-          "Arquitetura MVP",
-          "Página inicial",
-          "Monetização da Web3",
-          "Roteiro de Funcionalidades"
-        ]
-      },
-      {
-        "role": "Engenheiro Frontend",
-        "company": "Grainlify (Código Aberto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Interface do usuário e funcionalidades aprimoradas em todo o Grainlify com design responsivo, layout de painel e interações dinâmicas do ecossistema.",
-        "highlights": [
-          "Layout do painel de controle",
-          "Correções para o Mobile Hero",
-          "Brindes de Perfil",
-          "Filtros de classificação"
-        ]
-      },
-      {
-        "role": "Engenheiro Frontend",
-        "company": "Remitwise (Código Aberto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Desenvolvi e aprimorei componentes e páginas da interface do usuário, com foco em layouts responsivos, interações fluidas e uma experiência de usuário consistente.",
-        "highlights": [
-          "Entrada do destinatário",
-          "Estrutura do layout",
-          "UX do Formulário",
-          "Consistência da experiência do usuário"
-        ]
-      },
-      {
-        "role": "Engenheiro Frontend",
-        "company": "Stellar Wrap (Código Aberto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Adicionado suporte a múltiplas redes com alternância perfeita entre Mainnet e Testnet, chamadas de API com reconhecimento de rede e tratamento de estado com segurança de tipos.",
-        "highlights": [
-          "Alternar rede",
-          "Chamadas de API",
-          "Manuseio seguro de tipos",
-          "Estado Zustand"
-        ]
-      },
-      {
-        "role": "Engenheiro Frontend",
-        "company": "CommitLabs (Código Aberto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Criei uma seção Hero responsiva com animações e compus uma página de Marketplace de Compromissos usando componentes existentes com estado em nível de página.",
-        "highlights": [
-          "Seção Herói",
-          "Página do Marketplace",
-          "Layout responsivo",
-          "Figma Fidelity"
-        ]
-      },
-      {
-        "role": "Engenheiro de UI",
-        "company": "SkillSphere (Código Aberto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Implementamos uma biblioteca de componentes de interface do usuário reutilizáveis com suporte ao modo escuro e componentes escaláveis orientados a propriedades para um design consistente.",
-        "highlights": [
-          "Componentes de adereços",
-          "Lidar com os Estados",
-          "Interface de usuário reutilizável",
-          "Suporte ao Modo Escuro"
-        ]
-      },
-      {
-        "role": "Engenheiro Frontend",
-        "company": "Stellar-Guilds (Código Aberto)",
-        "location": "Remoto",
-        "period": "2026",
-        "description": "Projetei e construí a interface do usuário da página inicial com seções responsivas e um fundo de animação de partículas otimizado com conexões dinâmicas.",
-        "highlights": [
-          "Desempenho Otimizado",
-          "Animação de Partículas",
-          "Interface de usuário responsiva",
-          "Animações suaves"
+          "Rust",
+          "Soroban",
+          "Ecossistema Stellar",
+          "Smart Contracts"
         ]
       },
       {

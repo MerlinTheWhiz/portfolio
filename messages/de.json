@@ -70,7 +70,7 @@
     "headingPrefix": "Fokussiert auf die Schaffung",
     "emphasizedWord": "wirkungsvoll",
     "headingSuffix": "Lösungen",
-    "paragraph1": "Ich bin Michael Anokam, ein Softwareentwickler mit Leidenschaft für innovative Lösungen, die wirklich etwas bewegen. Dank meiner Expertise in der Full-Stack-Entwicklung setze ich Ideen durch eleganten Code und durchdachtes Design in die Realität um.",
+    "paragraph1": "Ich bin Michael Anokam, aka MerlinTheWhiz, ein Softwareentwickler mit Leidenschaft für innovative Lösungen, die wirklich etwas bewegen. Dank meiner Expertise in der Full-Stack-Entwicklung setze ich Ideen durch eleganten Code und durchdachtes Design in die Realität um.",
     "paragraph2": "Meine Arbeit konzentriert sich auf die Entwicklung skalierbarer Anwendungen, die Optimierung der Performance und die Bereitstellung nahtloser Nutzererlebnisse. Ich glaube an Code, der nicht nur funktional, sondern auch wartungsfreundlich, effizient und zukunftssicher ist."
   },
   "highlights": {
@@ -244,94 +244,29 @@
     "description": "Eine Zeitleiste des jüngsten Wachstums, der bewältigten Herausforderungen und der erreichten Meilensteine im Laufe meiner Karriere.",
     "entries": [
       {
-        "role": "Technischer Leiter",
-        "company": "BLACKfrica (Startup)",
-        "location": "Nigeria (Fernzugriff)",
-        "period": "2026 – heute",
-        "description": "Entwicklung eines MVP für ein dezentrales Fashion-Modeling-Ökosystem mit Landingpages, technischer Struktur und NFT-Lizenzlogik.",
+        "role": "Freelance Softwareentwickler",
+        "company": "Selbstständig",
+        "location": "Remote",
+        "period": "2023 - Gegenwart",
+        "description": "Entwicklung von End-to-End-Weblösungen für Kunden – von Produkt-UI bis hin zu produktionsreifen Anwendungen – mit Fokus auf saubere UX, Performance und zuverlässige Engineering-Praxis.",
         "highlights": [
-          "MVP-Architektur",
-          "Landingpage",
-          "Web3-Monetarisierung",
-          "Feature-Roadmap"
+          "Full-Stack-Entwicklung",
+          "Kundenprojekte",
+          "Produkt-UI",
+          "End-to-End-Lösungen"
         ]
       },
       {
-        "role": "Frontend-Entwickler",
-        "company": "Grainlify (Open Source)",
-        "location": "Fernbedienung",
-        "period": "2026",
-        "description": "Verbesserte Benutzeroberfläche und Funktionalität in Grainlify durch responsives Design, Dashboard-Layout und dynamische Interaktionen im Ökosystem.",
+        "role": "Open-Source-Mitwirkender",
+        "company": "Drips & GrantFox",
+        "location": "Remote",
+        "period": "2026 - Gegenwart",
+        "description": "Mitwirkung am Stellar-Open-Source-Ökosystem über Drips und GrantFox, wobei Rust- und Soroban-Expertise eingesetzt wird, um Smart Contracts, Tools und entwicklerorientierte Funktionen zu bauen und zu verbessern.",
         "highlights": [
-          "Dashboard-Layout",
-          "Mobile Hero-Fixes",
-          "Profil-Toasts",
-          "Bestenlistenfilter"
-        ]
-      },
-      {
-        "role": "Frontend-Entwickler",
-        "company": "Remitwise (Open Source)",
-        "location": "Fernbedienung",
-        "period": "2026",
-        "description": "Entwicklung und Verbesserung von UI-Komponenten und -Seiten mit Fokus auf responsive Layouts, nahtlose Interaktionen und ein konsistentes Benutzererlebnis.",
-        "highlights": [
-          "Empfängereingabe",
-          "Layoutstruktur",
-          "Formular-UX",
-          "UX-Konsistenz"
-        ]
-      },
-      {
-        "role": "Frontend-Entwickler",
-        "company": "Stellar Wrap (Open Source)",
-        "location": "Fernbedienung",
-        "period": "2026",
-        "description": "Unterstützung für mehrere Netzwerke hinzugefügt, inklusive nahtlosem Wechsel zwischen Mainnet und Testnet, netzwerkfähigen API-Aufrufen und typsicherer Zustandsverwaltung.",
-        "highlights": [
-          "Netzwerk-Umschalter",
-          "API-Aufrufe",
-          "Typsichere Handhabung",
-          "Zustand"
-        ]
-      },
-      {
-        "role": "Frontend-Entwickler",
-        "company": "CommitLabs (Open Source)",
-        "location": "Fernbedienung",
-        "period": "2026",
-        "description": "Ich habe einen responsiven Hero-Bereich mit Animationen erstellt und die Commitment Marketplace-Seite unter Verwendung vorhandener Komponenten mit Seitenstatus zusammengestellt.",
-        "highlights": [
-          "Heldenbereich",
-          "Marktplatzseite",
-          "Responsives Layout",
-          "Figma-Fidelity"
-        ]
-      },
-      {
-        "role": "UI-Entwickler",
-        "company": "SkillSphere (Open Source)",
-        "location": "Fernbedienung",
-        "period": "2026",
-        "description": "Implementierte eine wiederverwendbare UI-Komponentenbibliothek mit Unterstützung für den Dunkelmodus und skalierbaren, props-gesteuerten Komponenten für ein konsistentes Design.",
-        "highlights": [
-          "Requisitenkomponenten",
-          "Staaten im Umgang mit",
-          "Wiederverwendbare Benutzeroberfläche",
-          "Unterstützung für den Dunkelmodus"
-        ]
-      },
-      {
-        "role": "Frontend-Entwickler",
-        "company": "Stellar-Gilden (Open Source)",
-        "location": "Fernbedienung",
-        "period": "2026",
-        "description": "Ich habe die Benutzeroberfläche der Landingpage mit responsiven Abschnitten und einem optimierten Partikelanimationshintergrund mit dynamischen Verbindungen entworfen und erstellt.",
-        "highlights": [
-          "Optimierte Leistung",
-          "Partikelanimation",
-          "Responsive Benutzeroberfläche",
-          "Flüssige Animationen"
+          "Rust",
+          "Soroban",
+          "Stellar-Ökosystem",
+          "Smart Contracts"
         ]
       },
       {

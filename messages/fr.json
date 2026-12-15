@@ -70,7 +70,7 @@
     "headingPrefix": "Axé sur la création",
     "emphasizedWord": "impactant",
     "headingSuffix": "solutions",
-    "paragraph1": "Je suis Michael Anokam, ingénieur logiciel passionné par la création de solutions innovantes à fort impact. Fort d'une expertise en développement full-stack, je donne vie aux idées grâce à un code élégant et une conception soignée.",
+    "paragraph1": "Je suis Michael Anokam, aka MerlinTheWhiz, ingénieur logiciel passionné par la création de solutions innovantes à fort impact. Fort d'une expertise en développement full-stack, je donne vie aux idées grâce à un code élégant et une conception soignée.",
     "paragraph2": "Mon travail consiste à développer des applications évolutives, à optimiser leurs performances et à offrir une expérience utilisateur fluide. Je crois en un code non seulement fonctionnel, mais aussi maintenable, efficace et pérenne."
   },
   "highlights": {
@@ -244,94 +244,29 @@
     "description": "Chronologie de ma croissance récente, des défis surmontés et des étapes importantes franchies tout au long de ma carrière.",
     "entries": [
       {
-        "role": "Responsable technique",
-        "company": "BLACKfrica (Startup)",
-        "location": "Nigéria (à distance)",
-        "period": "2026 - Aujourd'hui",
-        "description": "Création d'un MVP pour un écosystème de modélisation de mode décentralisé comprenant des pages de destination, une structure technique et une logique de redevances NFT.",
+        "role": "Ingénieur Logiciel Freelance",
+        "company": "Indépendant",
+        "location": "À distance",
+        "period": "2023 - Présent",
+        "description": "Réalisation de solutions web de bout en bout pour des clients, de l'interface produit aux applications prêtes pour la production, avec un accent sur une UX soignée, la performance et une ingénierie fiable.",
         "highlights": [
-          "Architecture MVP",
-          "Page d'accueil",
-          "Monétisation Web3",
-          "Feuille de route des fonctionnalités"
+          "Livraison Full-Stack",
+          "Projets Clients",
+          "UI Produit",
+          "Développement de Bout en Bout"
         ]
       },
       {
-        "role": "Ingénieur front-end",
-        "company": "Grainlify (Open Source)",
-        "location": "Télécommande",
-        "period": "2026",
-        "description": "Amélioration de l'interface utilisateur et des fonctionnalités de Grainlify grâce à une conception réactive, une mise en page du tableau de bord et des interactions dynamiques au sein de l'écosystème.",
+        "role": "Contributeur Open Source",
+        "company": "Drips & GrantFox",
+        "location": "À distance",
+        "period": "2026 - Présent",
+        "description": "Contribution à l'écosystème open source de Stellar via Drips et GrantFox, en mettant à profit une expertise en Rust et Soroban pour construire et améliorer des smart contracts, des outils et des fonctionnalités orientées développeurs.",
         "highlights": [
-          "Mise en page du tableau de bord",
-          "Correctifs pour Mobile Hero",
-          "Toasts de profil",
-          "Filtres de classement"
-        ]
-      },
-      {
-        "role": "Ingénieur front-end",
-        "company": "Remitwise (logiciel libre)",
-        "location": "Télécommande",
-        "period": "2026",
-        "description": "Conception et amélioration des composants et pages d'interface utilisateur, en mettant l'accent sur des mises en page réactives, des interactions fluides et une expérience utilisateur cohérente.",
-        "highlights": [
-          "Entrée du destinataire",
-          "Structure de mise en page",
-          "Expérience utilisateur du formulaire",
-          "Cohérence de l'expérience utilisateur"
-        ]
-      },
-      {
-        "role": "Ingénieur front-end",
-        "company": "Stellar Wrap (Open Source)",
-        "location": "Télécommande",
-        "period": "2026",
-        "description": "Ajout d'une prise en charge multi-réseaux avec commutation transparente entre Mainnet et Testnet, appels d'API prenant en compte le réseau et gestion d'état sécurisée.",
-        "highlights": [
-          "Basculement du réseau",
-          "Appels API",
-          "Manipulation de type sûr",
-          "État de Zustand"
-        ]
-      },
-      {
-        "role": "Ingénieur front-end",
-        "company": "CommitLabs (Open Source)",
-        "location": "Télécommande",
-        "period": "2026",
-        "description": "Création d'une section Hero réactive avec animations et composition d'une page Commitment Marketplace à l'aide de composants existants avec un état au niveau de la page.",
-        "highlights": [
-          "Section Héros",
-          "Page Marketplace",
-          "Mise en page réactive",
-          "Figma Fidélité"
-        ]
-      },
-      {
-        "role": "Ingénieur en interface utilisateur",
-        "company": "SkillSphere (Open Source)",
-        "location": "Télécommande",
-        "period": "2026",
-        "description": "J'ai implémenté une bibliothèque de composants d'interface utilisateur réutilisables avec prise en charge du mode sombre et des composants évolutifs pilotés par les propriétés pour une conception cohérente.",
-        "highlights": [
-          "Éléments accessoires",
-          "Gestion des États",
-          "Interface utilisateur réutilisable",
-          "Prise en charge du mode sombre"
-        ]
-      },
-      {
-        "role": "Ingénieur front-end",
-        "company": "Stellar-Guilds (Open Source)",
-        "location": "Télécommande",
-        "period": "2026",
-        "description": "J'ai conçu et réalisé l'interface utilisateur de la page d'accueil avec des sections réactives et un arrière-plan d'animation de particules optimisé avec des connexions dynamiques.",
-        "highlights": [
-          "Performances optimisées",
-          "Animation de particules",
-          "Interface utilisateur réactive",
-          "Animations fluides"
+          "Rust",
+          "Soroban",
+          "Écosystème Stellar",
+          "Smart Contracts"
         ]
       },
       {

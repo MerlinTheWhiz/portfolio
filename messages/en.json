@@ -51,7 +51,9 @@
   },
   "hero": {
     "available": "Available for new projects",
-    "roles": ["Software Engineer"],
+    "roles": [
+      "Software Engineer"
+    ],
     "description": "Creative software engineer specializing in building innovative solutions that bridge technology and user experience. I craft clean, efficient code and transform ideas into impactful digital products.",
     "viewMyWork": "View My Work",
     "getInTouch": "Get In Touch"
@@ -68,7 +70,7 @@
     "headingPrefix": "Focused on creating",
     "emphasizedWord": "impactful",
     "headingSuffix": "solutions",
-    "paragraph1": "I'm Michael Anokam, a software engineer passionate about creating innovative solutions that make a real impact. With expertise spanning full-stack development, I bring ideas to life through elegant code and thoughtful design.",
+    "paragraph1": "I'm Michael Anokam, aka MerlinTheWhiz, a software engineer passionate about creating innovative solutions that make a real impact. With expertise spanning full-stack development, I bring ideas to life through elegant code and thoughtful design.",
     "paragraph2": "My work focuses on building scalable applications, optimizing performance, and delivering seamless user experiences. I believe in writing code that's not just functional, but maintainable, efficient, and future-proof."
   },
   "highlights": {
@@ -90,14 +92,57 @@
       "tools": "Tools"
     },
     "items": {
-      "frontend": ["HTML5 & CSS3", "JavaScript", "React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-      "backend": ["Python", "Django", "Node.js", "Express.js", "PostgreSQL", "MongoDB", "GraphQL"],
-      "devops": ["AWS", "Docker", "Kubernetes", "CI/CD", "Terraform", "Linux", "GitHub Actions"],
-      "tools": ["Git", "Figma", "VS Code", "Postman", "Jira", "Notion", "Slack"]
+      "frontend": [
+        "HTML5 & CSS3",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      "backend": [
+        "Python",
+        "Django",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "MongoDB",
+        "GraphQL"
+      ],
+      "devops": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform",
+        "Linux",
+        "GitHub Actions"
+      ],
+      "tools": [
+        "Git",
+        "Figma",
+        "VS Code",
+        "Postman",
+        "Jira",
+        "Notion",
+        "Slack"
+      ]
     }
   },
   "logoMarquee": {
-    "items": ["React", "Node.js", "TypeScript", "Python", "PostgreSQL", "MongoDB", "Docker", "AWS", "GraphQL", "Kubernetes"]
+    "items": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "Python",
+      "PostgreSQL",
+      "MongoDB",
+      "Docker",
+      "AWS",
+      "GraphQL",
+      "Kubernetes"
+    ]
   },
   "projects": {
     "badge": "Featured Work",
@@ -111,31 +156,59 @@
         "title": "MediAxis",
         "description": "A hospital management system that streamlines patient records, appointments, billing, and staff workflows through a unified dashboard.",
         "category": "Personal",
-        "tags": ["React", "Django", "PostgreSQL", "Tailwind", "Framer Motion"]
+        "tags": [
+          "React",
+          "Django",
+          "PostgreSQL",
+          "Tailwind",
+          "Framer Motion"
+        ]
       },
       "portfolio": {
         "title": "Portfolio",
         "description": "My personal portfolio showcasing selected projects, design experiments, and interactive UI with smooth animations.",
         "category": "Personal",
-        "tags": ["Next.js", "TypeScript", "Tailwind", "Framer Motion"]
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
       },
       "cleanSpark": {
         "title": "CleanSpark",
         "description": "A clean energy product website showcase promoting sustainable solar solutions for African homes and businesses.",
         "category": "Client",
-        "tags": ["Next.js", "TypeScript", "Tailwind", "GSAP"]
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "GSAP"
+        ]
       },
       "blackfrica": {
         "title": "Blackfrica",
         "description": "A culturally-driven NFT marketplace spotlighting African digital art and creators, featuring curated collections, seamless wallet integration, and immersive animated UI.",
         "category": "Client",
-        "tags": ["Next.js", "TypeScript", "Tailwind", "Framer Motion", "Web3"]
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion",
+          "Web3"
+        ]
       },
       "passLock": {
         "title": "PassLock",
         "description": "A secure desktop password manager built with Python and CustomTkinter. Store, manage, and retrieve your passwords locally with encrypted storage and a master password protecting everything.",
         "category": "Personal",
-        "tags": ["Python", "CustomTkinter", "Cryptography", "Pillow", "Pyperclip"]
+        "tags": [
+          "Python",
+          "CustomTkinter",
+          "Cryptography",
+          "Pillow",
+          "Pyperclip"
+        ]
       }
     },
     "categoryTabs": {
@@ -171,60 +244,30 @@
     "description": "A timeline of recent growth, challenges overcome, and milestones achieved across my career.",
     "entries": [
       {
-        "role": "Tech Lead",
-        "company": "BLACKfrica (Startup)",
-        "location": "Nigeria (Remote)",
+        "role": "Freelance Software Engineer",
+        "company": "Self-Employed",
+        "location": "Remote",
+        "period": "2023 - Present",
+        "description": "Delivering end-to-end web solutions for clients, from product UI to production-ready applications, with a focus on clean UX, performance, and reliable engineering.",
+        "highlights": [
+          "Full-Stack Delivery",
+          "Client Projects",
+          "Product UI",
+          "End-to-End Builds"
+        ]
+      },
+      {
+        "role": "Open Source Contributor",
+        "company": "Drips & GrantFox",
+        "location": "Remote",
         "period": "2026 - Present",
-        "description": "Building an MVP for a decentralized fashion modeling ecosystem with landing pages, technical structure, and NFT royalty logic.",
-        "highlights": ["MVP Architecture", "Landing Page", "Web3 Monetization", "Feature Roadmap"]
-      },
-      {
-        "role": "Frontend Engineer",
-        "company": "Grainlify (Open Source)",
-        "location": "Remote",
-        "period": "2026",
-        "description": "Enhanced UI and functionality across Grainlify with responsive design, dashboard layout, and dynamic ecosystem interactions.",
-        "highlights": ["Dashboard Layout", "Mobile Hero Fixes", "Profile Toasts", "Leaderboard Filters"]
-      },
-      {
-        "role": "Frontend Engineer",
-        "company": "Remitwise (Open Source)",
-        "location": "Remote",
-        "period": "2026",
-        "description": "Built and improved UI components and pages, focusing on responsive layouts, seamless interactions, and consistent user experience.",
-        "highlights": ["Recipient Input", "Layout Structure", "Form UX", "UX Consistency"]
-      },
-      {
-        "role": "Frontend Engineer",
-        "company": "Stellar Wrap (Open Source)",
-        "location": "Remote",
-        "period": "2026",
-        "description": "Added multi-network support with seamless Mainnet/Testnet switching, network-aware API calls, and type-safe state handling.",
-        "highlights": ["Network Toggle", "API Calls", "Type-Safe Handling", "Zustand State"]
-      },
-      {
-        "role": "Frontend Engineer",
-        "company": "CommitLabs (Open Source)",
-        "location": "Remote",
-        "period": "2026",
-        "description": "Built responsive Hero Section with animations and composed Commitment Marketplace page using existing components with page-level state.",
-        "highlights": ["Hero Section", "Marketplace Page", "Responsive Layout", "Figma Fidelity"]
-      },
-      {
-        "role": "UI Engineer",
-        "company": "SkillSphere (Open Source)",
-        "location": "Remote",
-        "period": "2026",
-        "description": "Implemented a reusable UI component library with dark-mode support and scalable props-driven components for consistent design.",
-        "highlights": ["Props Components", "States Handling", "Reusable UI", "Dark Mode Support"]
-      },
-      {
-        "role": "Frontend Engineer",
-        "company": "Stellar-Guilds (Open Source)",
-        "location": "Remote",
-        "period": "2026",
-        "description": "Designed and built the landing page UI with responsive sections and an optimized particle animation background with dynamic connections.",
-        "highlights": ["Optimized Performance", "Particle Animation", "Responsive UI", "Smooth Animations"]
+        "description": "Contributing to the Stellar open-source ecosystem through Drips and GrantFox, applying Rust and Soroban expertise to build and improve smart contracts, tooling, and developer-facing features.",
+        "highlights": [
+          "Rust",
+          "Soroban",
+          "Stellar Ecosystem",
+          "Smart Contracts"
+        ]
       },
       {
         "role": "Frontend Engineer",
@@ -232,7 +275,11 @@
         "location": "Remote",
         "period": "2025",
         "description": "Built Carbnb, car rental system, in a hackathon team with structured roles (PM, UI/UX, backend/frontend) and collaborative workflows.",
-        "highlights": ["Hackathon Build", "Team Workflow", "GitHub Projects"]
+        "highlights": [
+          "Hackathon Build",
+          "Team Workflow",
+          "GitHub Projects"
+        ]
       }
     ]
   },

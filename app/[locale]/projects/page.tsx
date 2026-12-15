@@ -1,4 +1,5 @@
 import ProjectsClient from "./ProjectsClient";
+import { routing } from "@/i18n/routing";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -12,10 +13,17 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: t("metaTitle"),
     description: t("metaDescription"),
+    alternates: {
+      canonical: `/${locale}/projects`,
+      languages: {
+        ...Object.fromEntries(routing.locales.map((l) => [l, `/${l}/projects`])),
+        "x-default": `/${routing.defaultLocale}/projects`,
+      },
+    },
     openGraph: {
       title: t("ogTitle"),
       description: t("ogDescription"),
-      url: "https://michaelanokam.vercel.app/projects",
+      url: `https://michaelanokam.vercel.app/${locale}/projects`,
       images: [{ url: "/projects-og.png", width: 1200, height: 630 }],
     },
     twitter: {

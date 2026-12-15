@@ -70,7 +70,7 @@
     "headingPrefix": "专注于创造",
     "emphasizedWord": "有影响力的",
     "headingSuffix": "解决方案",
-    "paragraph1": "我是 Michael Anokam，一名软件工程师，热衷于创造能够产生真正影响的创新解决方案。凭借全栈开发方面的专业知识，我能够通过优雅的代码和周到的设计将想法变为现实。",
+    "paragraph1": "我是 Michael Anokam，aka MerlinTheWhiz，一名软件工程师，热衷于创造能够产生真正影响的创新解决方案。凭借全栈开发方面的专业知识，我能够通过优雅的代码和周到的设计将想法变为现实。",
     "paragraph2": "我的工作重点是构建可扩展的应用程序、优化性能并提供流畅的用户体验。我坚信，编写代码不仅要功能齐全，更要易于维护、高效且面向未来。"
   },
   "highlights": {
@@ -244,94 +244,29 @@
     "description": "以下是我职业生涯中近期发展、克服的挑战和取得的里程碑的时间线。",
     "entries": [
       {
-        "role": "技术主管",
-        "company": "BLACKfrica（初创公司）",
-        "location": "尼日利亚（远程）",
-        "period": "2026年至今",
-        "description": "为去中心化时尚模特生态系统构建最小可行产品 (MVP)，包括着陆页、技术架构和 NFT 版税逻辑。",
+        "role": "自由职业软件工程师",
+        "company": "自由职业",
+        "location": "远程",
+        "period": "2023 - 至今",
+        "description": "为客户提供端到端的 Web 解决方案，从产品界面到可上线的生产级应用，专注于简洁的用户体验、性能和可靠的工程质量。",
         "highlights": [
-          "MVP架构",
-          "着陆页",
-          "Web3 货币化",
-          "功能路线图"
+          "全栈交付",
+          "客户项目",
+          "产品界面",
+          "端到端开发"
         ]
       },
       {
-        "role": "前端工程师",
-        "company": "Grainlify（开源）",
-        "location": "偏僻的",
-        "period": "2026",
-        "description": "Grainlify 的用户界面和功能得到增强，采用了响应式设计、仪表板布局和动态生态系统交互。",
+        "role": "开源贡献者",
+        "company": "Drips & GrantFox",
+        "location": "远程",
+        "period": "2026 - 至今",
+        "description": "通过 Drips 和 GrantFox 为 Stellar 开源生态做出贡献，运用 Rust 和 Soroban 专业能力构建和改进智能合约、工具及面向开发者的功能。",
         "highlights": [
-          "仪表盘布局",
-          "移动英雄修复",
-          "个人资料祝酒词",
-          "排行榜筛选器"
-        ]
-      },
-      {
-        "role": "前端工程师",
-        "company": "Remitwise（开源）",
-        "location": "偏僻的",
-        "period": "2026",
-        "description": "构建并改进了用户界面组件和页面，重点关注响应式布局、无缝交互和一致的用户体验。",
-        "highlights": [
-          "接收者输入",
-          "布局结构",
-          "表单用户体验",
-          "用户体验一致性"
-        ]
-      },
-      {
-        "role": "前端工程师",
-        "company": "Stellar Wrap（开源软件）",
-        "location": "偏僻的",
-        "period": "2026",
-        "description": "增加了多网络支持，实现了主网/测试网的无缝切换、网络感知 API 调用和类型安全的状态处理。",
-        "highlights": [
-          "网络切换",
-          "API调用",
-          "类型安全搬运",
-          "状态"
-        ]
-      },
-      {
-        "role": "前端工程师",
-        "company": "CommitLabs（开源）",
-        "location": "偏僻的",
-        "period": "2026",
-        "description": "使用现有组件和页面级状态，构建了带有动画效果的响应式英雄区域和承诺市场页面。",
-        "highlights": [
-          "英雄章节",
-          "市场页面",
-          "响应式布局",
-          "Figma Fidelity"
-        ]
-      },
-      {
-        "role": "UI工程师",
-        "company": "SkillSphere（开源）",
-        "location": "偏僻的",
-        "period": "2026",
-        "description": "实现了一个可重用的 UI 组件库，支持暗黑模式和可扩展的 props 驱动组件，以实现一致的设计。",
-        "highlights": [
-          "道具组件",
-          "各州处理",
-          "可重用的用户界面",
-          "支持深色模式"
-        ]
-      },
-      {
-        "role": "前端工程师",
-        "company": "Stellar-Guilds（开源）",
-        "location": "偏僻的",
-        "period": "2026",
-        "description": "设计并构建了具有响应式分区和优化粒子动画背景以及动态连接的着陆页用户界面。",
-        "highlights": [
-          "优化性能",
-          "粒子动画",
-          "响应式用户界面",
-          "流畅的动画"
+          "Rust",
+          "Soroban",
+          "Stellar 生态",
+          "智能合约"
         ]
       },
       {

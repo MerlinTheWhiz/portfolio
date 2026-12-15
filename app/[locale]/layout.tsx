@@ -54,10 +54,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     creator: t("author"),
     publisher: t("author"),
     robots: { index: true, follow: true },
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        ...Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
+        "x-default": `/${routing.defaultLocale}`,
+      },
+    },
     openGraph: {
       title: t("ogTitle"),
       description: t("ogDescription"),
-      url: "https://michaelanokam.vercel.app",
+      url: `https://michaelanokam.vercel.app/${locale}`,
       siteName: t("ogSiteName"),
       images: [
         {
