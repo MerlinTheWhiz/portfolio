@@ -7,6 +7,8 @@ import './DotGrid.css';
 
 gsap.registerPlugin(InertiaPlugin);
 
+const MOBILE_QUERY = '(max-width: 768px)';
+
 const throttle = (func, limit) => {
   let lastCall = 0;
   return function (...args) {
@@ -47,8 +49,8 @@ const DotGrid = ({
   const canvasRef = useRef(null);
   const dotsRef = useRef([]);
   const pointerRef = useRef({
-    x: 0,
-    y: 0,
+    x: -9999,
+    y: -9999,
     vx: 0,
     vy: 0,
     speed: 0,
@@ -56,6 +58,11 @@ const DotGrid = ({
     lastX: 0,
     lastY: 0
   });
+  const hoveringRef = useRef(false);
+  const loopingRef = useRef(false);
+  const rafRef = useRef(0);
+  const activeTweensRef = useRef(0);
+  const drawRef = useRef(() => {});
 
   const baseRgb = useMemo(() => hexToRgb(baseColor), [baseColor]);
   const activeRgb = useMemo(() => hexToRgb(activeColor), [activeColor]);
@@ -107,69 +114,132 @@ const DotGrid = ({
     dotsRef.current = dots;
   }, [dotSize, gap]);
 
-  useEffect(() => {
+  const draw = useCallback(() => {
     if (!circlePath) return;
 
-    let rafId;
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
     const proxSq = proximity * proximity;
+    const { x: px, y: py } = pointerRef.current;
 
-    const draw = () => {
-      const canvas = canvasRef.current;
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (const dot of dotsRef.current) {
+      const ox = dot.cx + dot.xOffset;
+      const oy = dot.cy + dot.yOffset;
+      const dx = dot.cx - px;
+      const dy = dot.cy - py;
+      const dsq = dx * dx + dy * dy;
 
-      const { x: px, y: py } = pointerRef.current;
-
-      for (const dot of dotsRef.current) {
-        const ox = dot.cx + dot.xOffset;
-        const oy = dot.cy + dot.yOffset;
-        const dx = dot.cx - px;
-        const dy = dot.cy - py;
-        const dsq = dx * dx + dy * dy;
-
-        let style = baseColor;
-        if (dsq <= proxSq) {
-          const dist = Math.sqrt(dsq);
-          const t = 1 - dist / proximity;
-          const r = Math.round(baseRgb.r + (activeRgb.r - baseRgb.r) * t);
-          const g = Math.round(baseRgb.g + (activeRgb.g - baseRgb.g) * t);
-          const b = Math.round(baseRgb.b + (activeRgb.b - baseRgb.b) * t);
-          style = `rgb(${r},${g},${b})`;
-        }
-
-        ctx.save();
-        ctx.translate(ox, oy);
-        ctx.fillStyle = style;
-        ctx.fill(circlePath);
-        ctx.restore();
+      let fill = baseColor;
+      if (dsq <= proxSq) {
+        const dist = Math.sqrt(dsq);
+        const t = 1 - dist / proximity;
+        const r = Math.round(baseRgb.r + (activeRgb.r - baseRgb.r) * t);
+        const g = Math.round(baseRgb.g + (activeRgb.g - baseRgb.g) * t);
+        const b = Math.round(baseRgb.b + (activeRgb.b - baseRgb.b) * t);
+        fill = `rgb(${r},${g},${b})`;
       }
 
-      rafId = requestAnimationFrame(draw);
-    };
-
-    draw();
-    return () => cancelAnimationFrame(rafId);
+      ctx.save();
+      ctx.translate(ox, oy);
+      ctx.fillStyle = fill;
+      ctx.fill(circlePath);
+      ctx.restore();
+    }
   }, [proximity, baseColor, activeRgb, baseRgb, circlePath]);
 
   useEffect(() => {
-    buildGrid();
+    drawRef.current = draw;
+    draw();
+  }, [draw]);
+
+  const startLoop = useCallback(() => {
+    if (loopingRef.current) return;
+    loopingRef.current = true;
+
+    const tick = () => {
+      drawRef.current();
+      if (!loopingRef.current) return;
+      rafRef.current = requestAnimationFrame(tick);
+    };
+
+    rafRef.current = requestAnimationFrame(tick);
+  }, []);
+
+  const stopLoopIfIdle = useCallback(() => {
+    if (hoveringRef.current || activeTweensRef.current > 0) return;
+    loopingRef.current = false;
+    cancelAnimationFrame(rafRef.current);
+    drawRef.current();
+  }, []);
+
+  const animateDot = useCallback((dot, pushX, pushY) => {
+    activeTweensRef.current += 1;
+    startLoop();
+    gsap.killTweensOf(dot);
+    gsap.to(dot, {
+      inertia: { xOffset: pushX, yOffset: pushY, resistance },
+      onComplete: () => {
+        gsap.to(dot, {
+          xOffset: 0,
+          yOffset: 0,
+          duration: returnDuration,
+          ease: 'elastic.out(1,0.75)',
+          onComplete: () => {
+            activeTweensRef.current = Math.max(0, activeTweensRef.current - 1);
+            stopLoopIfIdle();
+          },
+          onInterrupt: () => {
+            activeTweensRef.current = Math.max(0, activeTweensRef.current - 1);
+            stopLoopIfIdle();
+          }
+        });
+        dot._inertiaApplied = false;
+      },
+      onInterrupt: () => {
+        activeTweensRef.current = Math.max(0, activeTweensRef.current - 1);
+        stopLoopIfIdle();
+      }
+    });
+  }, [resistance, returnDuration, startLoop, stopLoopIfIdle]);
+
+  useEffect(() => {
+    const rebuild = () => {
+      buildGrid();
+      drawRef.current();
+    };
+
+    rebuild();
     let ro = null;
     if ('ResizeObserver' in window) {
-      ro = new ResizeObserver(buildGrid);
+      ro = new ResizeObserver(rebuild);
       wrapperRef.current && ro.observe(wrapperRef.current);
     } else {
-      window.addEventListener('resize', buildGrid);
+      window.addEventListener('resize', rebuild);
     }
     return () => {
       if (ro) ro.disconnect();
-      else window.removeEventListener('resize', buildGrid);
+      else window.removeEventListener('resize', rebuild);
     };
   }, [buildGrid]);
 
   useEffect(() => {
+    const media = window.matchMedia(MOBILE_QUERY);
+    const section = wrapperRef.current?.closest('#hero') || wrapperRef.current;
+
+    const resetPointer = () => {
+      pointerRef.current.x = -9999;
+      pointerRef.current.y = -9999;
+      pointerRef.current.speed = 0;
+    };
+
     const onMove = e => {
+      const canvas = canvasRef.current;
+      if (!canvas) return;
+
       const now = performance.now();
       const pr = pointerRef.current;
       const dt = pr.lastTime ? now - pr.lastTime : 16;
@@ -191,7 +261,7 @@ const DotGrid = ({
       pr.vy = vy;
       pr.speed = speed;
 
-      const rect = canvasRef.current.getBoundingClientRect();
+      const rect = canvas.getBoundingClientRect();
       pr.x = e.clientX - rect.left;
       pr.y = e.clientY - rect.top;
 
@@ -199,62 +269,79 @@ const DotGrid = ({
         const dist = Math.hypot(dot.cx - pr.x, dot.cy - pr.y);
         if (speed > speedTrigger && dist < proximity && !dot._inertiaApplied) {
           dot._inertiaApplied = true;
-          gsap.killTweensOf(dot);
           const pushX = dot.cx - pr.x + vx * 0.005;
           const pushY = dot.cy - pr.y + vy * 0.005;
-          gsap.to(dot, {
-            inertia: { xOffset: pushX, yOffset: pushY, resistance },
-            onComplete: () => {
-              gsap.to(dot, {
-                xOffset: 0,
-                yOffset: 0,
-                duration: returnDuration,
-                ease: 'elastic.out(1,0.75)'
-              });
-              dot._inertiaApplied = false;
-            }
-          });
+          animateDot(dot, pushX, pushY);
         }
       }
     };
 
+    const onEnter = () => {
+      hoveringRef.current = true;
+      startLoop();
+    };
+
+    const onLeave = () => {
+      hoveringRef.current = false;
+      resetPointer();
+      stopLoopIfIdle();
+    };
+
     const onClick = e => {
-      const rect = canvasRef.current.getBoundingClientRect();
+      const canvas = canvasRef.current;
+      if (!canvas) return;
+
+      const rect = canvas.getBoundingClientRect();
       const cx = e.clientX - rect.left;
       const cy = e.clientY - rect.top;
       for (const dot of dotsRef.current) {
         const dist = Math.hypot(dot.cx - cx, dot.cy - cy);
         if (dist < shockRadius && !dot._inertiaApplied) {
           dot._inertiaApplied = true;
-          gsap.killTweensOf(dot);
           const falloff = Math.max(0, 1 - dist / shockRadius);
           const pushX = (dot.cx - cx) * shockStrength * falloff;
           const pushY = (dot.cy - cy) * shockStrength * falloff;
-          gsap.to(dot, {
-            inertia: { xOffset: pushX, yOffset: pushY, resistance },
-            onComplete: () => {
-              gsap.to(dot, {
-                xOffset: 0,
-                yOffset: 0,
-                duration: returnDuration,
-                ease: 'elastic.out(1,0.75)'
-              });
-              dot._inertiaApplied = false;
-            }
-          });
+          animateDot(dot, pushX, pushY);
         }
       }
     };
 
     const throttledMove = throttle(onMove, 50);
-    window.addEventListener('mousemove', throttledMove, { passive: true });
+
+    const bindHover = () => {
+      if (!section || media.matches) return;
+      section.addEventListener('mouseenter', onEnter);
+      section.addEventListener('mousemove', throttledMove, { passive: true });
+      section.addEventListener('mouseleave', onLeave);
+    };
+
+    const unbindHover = () => {
+      if (!section) return;
+      section.removeEventListener('mouseenter', onEnter);
+      section.removeEventListener('mousemove', throttledMove);
+      section.removeEventListener('mouseleave', onLeave);
+      hoveringRef.current = false;
+      resetPointer();
+      stopLoopIfIdle();
+    };
+
+    const onMediaChange = () => {
+      unbindHover();
+      bindHover();
+    };
+
+    bindHover();
     window.addEventListener('click', onClick);
+    media.addEventListener('change', onMediaChange);
 
     return () => {
-      window.removeEventListener('mousemove', throttledMove);
+      unbindHover();
       window.removeEventListener('click', onClick);
+      media.removeEventListener('change', onMediaChange);
+      loopingRef.current = false;
+      cancelAnimationFrame(rafRef.current);
     };
-  }, [maxSpeed, speedTrigger, proximity, resistance, returnDuration, shockRadius, shockStrength]);
+  }, [maxSpeed, speedTrigger, proximity, shockRadius, shockStrength, animateDot, startLoop, stopLoopIfIdle]);
 
   return (
     <section className={`dot-grid ${className}`} style={style}>

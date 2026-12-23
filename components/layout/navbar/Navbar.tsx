@@ -1,6 +1,7 @@
 "use client";
 
 import { Link } from "@/i18n/navigation";
+import Image from "next/image";
 import logo from "../../../public/logo.png";
 import { Home, FolderGit2 } from "lucide-react";
 import { LuGithub, LuLinkedin, LuDownload } from "react-icons/lu";
@@ -9,7 +10,6 @@ import MobileMenu from "./MobileMenu";
 import TabletMenu from "./TabletMenu";
 import ThemeToggle from "../../ui/ThemeToggle";
 import ThemeToggleSlider from "../../ui/ThemeToggleSlider";
-import ThoughtAvatar from "@/components/ui/ThoughtAvatar";
 import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
@@ -25,7 +25,19 @@ const Navbar = () => {
         transition={{ duration: 0.5, delay: 0.2 }}
       >
         <div className="flex justify-between w-full sm:w-fit px-2 md:px-5 py-1 md:py-2 gap-10 sm:gap-4 items-center sm:justify-center">
-          <ThoughtAvatar logo={logo} />
+          <Link
+            href="/"
+            className="bg-accent-primary/15 shrink-0 rounded-full flex items-center justify-center md:hover:scale-105 transition-all duration-300"
+            title={t("home")}
+          >
+            <Image
+              src={logo}
+              width={45}
+              height={45}
+              alt="Avatar"
+              className="p-1"
+            />
+          </Link>
           
 
           {/* Mobile Navigation Links */}

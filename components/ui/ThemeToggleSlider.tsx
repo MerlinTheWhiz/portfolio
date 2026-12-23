@@ -56,7 +56,7 @@ export default function ThemeToggleSlider() {
       const bg =
         getComputedStyle(document.documentElement)
           .getPropertyValue("--color-background")
-          .trim() || (isDark ? "#0a0a0a" : "#f6faff");
+          .trim() || (isDark ? "#0a0a0a" : "#e8f2fc");
 
       setOverlay({ bg, x, y });
 

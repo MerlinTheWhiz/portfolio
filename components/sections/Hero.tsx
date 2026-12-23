@@ -7,6 +7,7 @@ import HoverRevealText from "../ui/HeroHoverRevealText";
 import HeroCursor from "../ui/HeroCursor";
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
+import { useTheme } from "next-themes";
 
 const container = {
   hidden: {},
@@ -24,35 +25,20 @@ const item = {
 
 const Hero = () => {
   const t = useTranslations("hero");
+  const { theme, systemTheme } = useTheme();
+  const currentTheme = theme === "system" ? systemTheme : theme;
+  const isDark = currentTheme === "dark";
+
   return (
     <section id="hero" className="relative bg-background flex py-26 sm:py-40">
       <HeroCursor />
-      {/* Dark mode background */}
-      <div className="absolute inset-0 z-0 dark:block hidden">
+      <div className="absolute inset-0 z-0">
         <div style={{ width: "100%", height: "800px", position: "relative" }}>
           <DotGrid
             style={{}}
             dotSize={4}
             gap={30}
-            baseColor="#000057"
-            activeColor="#057ef6"
-            proximity={150}
-            shockRadius={300}
-            shockStrength={6}
-            resistance={750}
-            returnDuration={1.5}
-          />
-        </div>
-      </div>
-
-      {/* Light mode background */}
-      <div className="absolute inset-0 z-0 block dark:hidden">
-        <div style={{ width: "100%", height: "800px", position: "relative" }}>
-          <DotGrid
-            style={{}}
-            dotSize={4}
-            gap={30}
-            baseColor="#d1d5db"
+            baseColor={isDark ? "#000057" : "#d1d5db"}
             activeColor="#057ef6"
             proximity={150}
             shockRadius={300}

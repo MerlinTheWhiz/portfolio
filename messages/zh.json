@@ -209,6 +209,28 @@
           "Pillow",
           "Pyperclip"
         ]
+      },
+      "jobrynth": {
+        "title": "Jobrynth",
+        "description": "一个求职工作区，可跟踪申请、发现匹配职位并协助优化简历，让每一步都集中在同一处。",
+        "category": "个人的",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
+      },
+      "corveo": {
+        "title": "Corveo",
+        "description": "一个企业名称检查工具，筛查域名可用性和美国商标，并给出评分报告，帮助判断该名称是否可以使用。",
+        "category": "客户",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Supabase"
+        ]
       }
     },
     "categoryTabs": {
@@ -244,23 +266,23 @@
     "description": "以下是我职业生涯中近期发展、克服的挑战和取得的里程碑的时间线。",
     "entries": [
       {
-        "role": "自由职业软件工程师",
-        "company": "自由职业",
+        "role": "联合创始人",
+        "company": "Xaendo",
         "location": "远程",
-        "period": "2023 - 至今",
-        "description": "为客户提供端到端的 Web 解决方案，从产品界面到可上线的生产级应用，专注于简洁的用户体验、性能和可靠的工程质量。",
+        "period": "2026年11月 - 至今",
+        "description": "联合创立 Xaendo，从创意和工程实现到打磨完成、可用的体验，设计并构建数字产品。",
         "highlights": [
-          "全栈交付",
-          "客户项目",
-          "产品界面",
-          "端到端开发"
+          "数字产品",
+          "软件解决方案",
+          "游戏开发",
+          "产品工程"
         ]
       },
       {
         "role": "开源贡献者",
         "company": "Drips & GrantFox",
         "location": "远程",
-        "period": "2026 - 至今",
+        "period": "2026年1月 - 至今",
         "description": "通过 Drips 和 GrantFox 为 Stellar 开源生态做出贡献，运用 Rust 和 Soroban 专业能力构建和改进智能合约、工具及面向开发者的功能。",
         "highlights": [
           "Rust",
@@ -270,10 +292,23 @@
         ]
       },
       {
+        "role": "自由职业软件工程师",
+        "company": "自由职业",
+        "location": "远程",
+        "period": "2023年8月 - 至今",
+        "description": "为客户提供端到端的 Web 解决方案，从产品界面到可上线的生产级应用，专注于简洁的用户体验、性能和可靠的工程质量。",
+        "highlights": [
+          "全栈交付",
+          "客户项目",
+          "产品界面",
+          "端到端开发"
+        ]
+      },
+      {
         "role": "前端工程师",
         "company": "QAC黑客马拉松",
         "location": "偏僻的",
-        "period": "2025",
+        "period": "2025年11月",
         "description": "在黑客马拉松团队中，我们构建了汽车租赁系统 Carbnb，团队成员角色分工明确（产品经理、UI/UX设计师、后端/前端开发人员），并采用协作式工作流程。",
         "highlights": [
           "黑客马拉松构建",

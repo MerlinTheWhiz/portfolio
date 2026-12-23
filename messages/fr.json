@@ -209,6 +209,28 @@
           "Pillow",
           "Pyperclip"
         ]
+      },
+      "jobrynth": {
+        "title": "Jobrynth",
+        "description": "Un espace de recherche d'emploi qui suit les candidatures, trouve des postes correspondants et aide à adapter le CV pour que chaque prochaine étape reste au même endroit.",
+        "category": "Personnel",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
+      },
+      "corveo": {
+        "title": "Corveo",
+        "description": "Un outil de vérification de nom d'entreprise qui contrôle la disponibilité des domaines et les marques américaines, puis renvoie un rapport noté pour savoir si un nom peut être revendiqué.",
+        "category": "Client",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Supabase"
+        ]
       }
     },
     "categoryTabs": {
@@ -244,23 +266,23 @@
     "description": "Chronologie de ma croissance récente, des défis surmontés et des étapes importantes franchies tout au long de ma carrière.",
     "entries": [
       {
-        "role": "Ingénieur Logiciel Freelance",
-        "company": "Indépendant",
+        "role": "Cofondateur",
+        "company": "Xaendo",
         "location": "À distance",
-        "period": "2023 - Présent",
-        "description": "Réalisation de solutions web de bout en bout pour des clients, de l'interface produit aux applications prêtes pour la production, avec un accent sur une UX soignée, la performance et une ingénierie fiable.",
+        "period": "Novembre 2026 - Présent",
+        "description": "Cofondation de Xaendo pour concevoir et construire des produits numériques, de l'idée et de l'ingénierie jusqu'à des expériences soignées et utilisables.",
         "highlights": [
-          "Livraison Full-Stack",
-          "Projets Clients",
-          "UI Produit",
-          "Développement de Bout en Bout"
+          "Produits Numériques",
+          "Solutions Logicielles",
+          "Développement de Jeux",
+          "Ingénierie Produit"
         ]
       },
       {
         "role": "Contributeur Open Source",
         "company": "Drips & GrantFox",
         "location": "À distance",
-        "period": "2026 - Présent",
+        "period": "Janvier 2026 - Présent",
         "description": "Contribution à l'écosystème open source de Stellar via Drips et GrantFox, en mettant à profit une expertise en Rust et Soroban pour construire et améliorer des smart contracts, des outils et des fonctionnalités orientées développeurs.",
         "highlights": [
           "Rust",
@@ -270,10 +292,23 @@
         ]
       },
       {
+        "role": "Ingénieur Logiciel Freelance",
+        "company": "Indépendant",
+        "location": "À distance",
+        "period": "Août 2023 - Présent",
+        "description": "Réalisation de solutions web de bout en bout pour des clients, de l'interface produit aux applications prêtes pour la production, avec un accent sur une UX soignée, la performance et une ingénierie fiable.",
+        "highlights": [
+          "Livraison Full-Stack",
+          "Projets Clients",
+          "UI Produit",
+          "Développement de Bout en Bout"
+        ]
+      },
+      {
         "role": "Ingénieur front-end",
         "company": "Hackathon QAC",
         "location": "Télécommande",
-        "period": "2025",
+        "period": "Novembre 2025",
         "description": "J'ai créé Carbnb, un système de location de voitures, au sein d'une équipe participant à un hackathon, avec des rôles structurés (chef de projet, UI/UX, backend/frontend) et des flux de travail collaboratifs.",
         "highlights": [
           "Construction du hackathon",

@@ -98,7 +98,7 @@ export default function ExperienceSection() {
                   variants={item2}
                 >
                   <div
-                    className={`group p-8 rounded-3xl border transition-all duration-500 border-border-default hover:border-accent-primary/40
+                    className={`group p-8 rounded-3xl border transition-all duration-500 border-border-default hover:border-accent-primary hover:ring-1 hover:ring-accent-primary hover:ring-inset
                     bg-background text-accent-primary/40"
                     } ${index % 2 === 0 ? "lg:text-right" : ""}`}
                   >

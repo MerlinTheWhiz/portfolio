@@ -1,8 +1,14 @@
 import mediaxis from "@/public/mediaxis.png";
-import portfolio from "@/public/portfolio.png";
+import portfolioDark from "@/public/portfolio-dark.png";
+import portfolioLight from "@/public/portfolio-light.png";
 import cleanspark from "@/public/cleanspark.png";
-import blackfrica from "@/public/blackfrica.png";
+import blackfricaDark from "@/public/blackfrica-dark.png";
+import blackfricaLight from "@/public/blackfrica-light.png";
 import passlock from "@/public/passlock.png";
+import jobrynthLight from "@/public/jobrynth-light.png";
+import jobrynthDark from "@/public/jobrynth-dark.png";
+import corveoLight from "@/public/corveo-light.png";
+import corveoDark from "@/public/corveo-dark.png";
 import { StaticImageData } from "next/image";
 
 export type ProjectCategory = "Personal" | "Client" | "Open Source";
@@ -12,6 +18,8 @@ export type Project = {
   title: string;
   description: string;
   image: StaticImageData;
+  imageLight?: StaticImageData;
+  imageDark?: StaticImageData;
   tags: string[];
   link: string;
   github?: string;
@@ -19,7 +27,25 @@ export type Project = {
   category: ProjectCategory;
 };
 
+export function getProjectImage(project: Project, isDark: boolean) {
+  if (isDark) return project.imageDark ?? project.image;
+  return project.imageLight ?? project.image;
+}
+
 export const projects: Project[] = [
+  {
+    id: 6,
+    title: "Jobrynth",
+    description:
+      "A job search workspace that tracks applications, finds matched roles, and helps tailor resumes so every next step stays in one place.",
+    image: jobrynthLight,
+    imageLight: jobrynthLight,
+    imageDark: jobrynthDark,
+    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
+    link: "https://jobrynth.com/",
+    featured: true,
+    category: "Personal",
+  },
   {
     id: 1,
     title: "MediAxis",
@@ -33,15 +59,43 @@ export const projects: Project[] = [
     category: "Personal",
   },
   {
+    id: 7,
+    title: "Corveo",
+    description:
+      "A business name checker that screens domain availability and US trademarks, then returns a scored report so you can see if a name is free to claim.",
+    image: corveoLight,
+    imageLight: corveoLight,
+    imageDark: corveoDark,
+    tags: ["Next.js", "TypeScript", "Tailwind", "Supabase"],
+    link: "https://corveo.tech/",
+    featured: true,
+    category: "Client",
+  },
+  {
+    id: 4,
+    title: "Blackfrica",
+    description:
+      "A culturally-driven NFT marketplace spotlighting African digital art and creators, featuring curated collections, seamless wallet integration, and immersive animated UI.",
+    image: blackfricaDark,
+    imageLight: blackfricaLight,
+    imageDark: blackfricaDark,
+    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion", "Web3"],
+    link: "https://blackfrica.vercel.app/",
+    github: "https://github.com/MerlinTheWhiz/Blackfrica",
+    featured: true,
+    category: "Client",
+  },
+  {
     id: 2,
     title: "Portfolio",
     description:
       "My personal portfolio showcasing selected projects, design experiments, and interactive UI with smooth animations.",
-    image: portfolio,
+    image: portfolioDark,
+    imageLight: portfolioLight,
+    imageDark: portfolioDark,
     tags: ["Next.js", "Tailwind", "TypeScript", "Framer Motion"],
     link: "https://michaelanokam.vercel.app/",
     github: "https://github.com/MerlinTheWhiz/portfolio",
-    featured: true,
     category: "Personal",
   },
   {
@@ -53,19 +107,6 @@ export const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "Tailwind", "GSAP"],
     link: "https://www.cleansparktechnologies.com/",
     github: "https://github.com/codeAKstan/CleanSpark",
-    featured: true,
-    category: "Client",
-  },
-  {
-    id: 4,
-    title: "Blackfrica",
-    description:
-      "A culturally-driven NFT marketplace spotlighting African digital art and creators, featuring curated collections, seamless wallet integration, and immersive animated UI.",
-    image: blackfrica,
-    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion", "Web3"],
-    link: "https://blackfrica.vercel.app/",
-    github: "https://github.com/MerlinTheWhiz/Blackfrica",
-    featured: true,
     category: "Client",
   },
   {

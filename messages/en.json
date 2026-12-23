@@ -209,6 +209,28 @@
           "Pillow",
           "Pyperclip"
         ]
+      },
+      "jobrynth": {
+        "title": "Jobrynth",
+        "description": "A job search workspace that tracks applications, finds matched roles, and helps tailor resumes so every next step stays in one place.",
+        "category": "Personal",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
+      },
+      "corveo": {
+        "title": "Corveo",
+        "description": "A business name checker that screens domain availability and US trademarks, then returns a scored report so you can see if a name is free to claim.",
+        "category": "Client",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Supabase"
+        ]
       }
     },
     "categoryTabs": {
@@ -244,23 +266,23 @@
     "description": "A timeline of recent growth, challenges overcome, and milestones achieved across my career.",
     "entries": [
       {
-        "role": "Freelance Software Engineer",
-        "company": "Self-Employed",
+        "role": "Co-Founder",
+        "company": "Xaendo",
         "location": "Remote",
-        "period": "2023 - Present",
-        "description": "Delivering end-to-end web solutions for clients, from product UI to production-ready applications, with a focus on clean UX, performance, and reliable engineering.",
+        "period": "November 2026 - Present",
+        "description": "Co-founding Xaendo to design and build digital products, from idea and engineering through to polished, usable experiences.",
         "highlights": [
-          "Full-Stack Delivery",
-          "Client Projects",
-          "Product UI",
-          "End-to-End Builds"
+          "Digital Products",
+          "Software Solutions",
+          "Game Development",
+          "Product Engineering"
         ]
       },
       {
         "role": "Open Source Contributor",
         "company": "Drips & GrantFox",
         "location": "Remote",
-        "period": "2026 - Present",
+        "period": "January 2026 - Present",
         "description": "Contributing to the Stellar open-source ecosystem through Drips and GrantFox, applying Rust and Soroban expertise to build and improve smart contracts, tooling, and developer-facing features.",
         "highlights": [
           "Rust",
@@ -270,10 +292,23 @@
         ]
       },
       {
+        "role": "Freelance Software Engineer",
+        "company": "Self-Employed",
+        "location": "Remote",
+        "period": "August 2023 - Present",
+        "description": "Delivering end-to-end web solutions for clients, from product UI to production-ready applications, with a focus on clean UX, performance, and reliable engineering.",
+        "highlights": [
+          "Full-Stack Delivery",
+          "Client Projects",
+          "Product UI",
+          "End-to-End Builds"
+        ]
+      },
+      {
         "role": "Frontend Engineer",
         "company": "QAC Hackathon",
         "location": "Remote",
-        "period": "2025",
+        "period": "November 2025",
         "description": "Built Carbnb, car rental system, in a hackathon team with structured roles (PM, UI/UX, backend/frontend) and collaborative workflows.",
         "highlights": [
           "Hackathon Build",
