@@ -16,8 +16,8 @@
 /* Light mode variables */
 @theme {
   /* Backgrounds */
-  --color-background: #f6faff;
-  --color-background-card: #eef6ff;
+  --color-background: #e8f2fc;
+  --color-background-card: #f4f9ff;
 
   /* Text */
   --color-text-primary: #0a0a0a;
@@ -26,8 +26,8 @@
   --color-text-placeholder: #9ca3af;
 
   /* Borders */
-  --color-border-default: #e5e7eb;
-  --color-border-muted: #d1d5db;
+  --color-border-default: #c3d4e8;
+  --color-border-muted: #d0dcea;
 
   /* Accent Colors */
   --color-accent-primary: #057ef6;

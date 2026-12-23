@@ -209,6 +209,28 @@
           "Pillow",
           "Pyperclip"
         ]
+      },
+      "jobrynth": {
+        "title": "Jobrynth",
+        "description": "Ein Arbeitsbereich für die Jobsuche, der Bewerbungen verfolgt, passende Stellen findet und beim Anpassen des Lebenslaufs hilft, damit jeder nächste Schritt an einem Ort bleibt.",
+        "category": "Persönlich",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
+      },
+      "corveo": {
+        "title": "Corveo",
+        "description": "Ein Prüfer für Unternehmensnamen, der Domain-Verfügbarkeit und US-Marken screent und anschließend einen bewerteten Bericht liefert, damit klar ist, ob ein Name beansprucht werden kann.",
+        "category": "Kunde",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Supabase"
+        ]
       }
     },
     "categoryTabs": {
@@ -244,23 +266,23 @@
     "description": "Eine Zeitleiste des jüngsten Wachstums, der bewältigten Herausforderungen und der erreichten Meilensteine im Laufe meiner Karriere.",
     "entries": [
       {
-        "role": "Freelance Softwareentwickler",
-        "company": "Selbstständig",
+        "role": "Mitgründer",
+        "company": "Xaendo",
         "location": "Remote",
-        "period": "2023 - Gegenwart",
-        "description": "Entwicklung von End-to-End-Weblösungen für Kunden – von Produkt-UI bis hin zu produktionsreifen Anwendungen – mit Fokus auf saubere UX, Performance und zuverlässige Engineering-Praxis.",
+        "period": "November 2026 - Gegenwart",
+        "description": "Mitgründung von Xaendo, um digitale Produkte zu konzipieren und zu entwickeln – von der Idee und dem Engineering bis hin zu ausgereiften, nutzbaren Erlebnissen.",
         "highlights": [
-          "Full-Stack-Entwicklung",
-          "Kundenprojekte",
-          "Produkt-UI",
-          "End-to-End-Lösungen"
+          "Digitale Produkte",
+          "Softwarelösungen",
+          "Spieleentwicklung",
+          "Produktentwicklung"
         ]
       },
       {
         "role": "Open-Source-Mitwirkender",
         "company": "Drips & GrantFox",
         "location": "Remote",
-        "period": "2026 - Gegenwart",
+        "period": "Januar 2026 - Gegenwart",
         "description": "Mitwirkung am Stellar-Open-Source-Ökosystem über Drips und GrantFox, wobei Rust- und Soroban-Expertise eingesetzt wird, um Smart Contracts, Tools und entwicklerorientierte Funktionen zu bauen und zu verbessern.",
         "highlights": [
           "Rust",
@@ -270,10 +292,23 @@
         ]
       },
       {
+        "role": "Freelance Softwareentwickler",
+        "company": "Selbstständig",
+        "location": "Remote",
+        "period": "August 2023 - Gegenwart",
+        "description": "Entwicklung von End-to-End-Weblösungen für Kunden – von Produkt-UI bis hin zu produktionsreifen Anwendungen – mit Fokus auf saubere UX, Performance und zuverlässige Engineering-Praxis.",
+        "highlights": [
+          "Full-Stack-Entwicklung",
+          "Kundenprojekte",
+          "Produkt-UI",
+          "End-to-End-Lösungen"
+        ]
+      },
+      {
         "role": "Frontend-Entwickler",
         "company": "QAC Hackathon",
         "location": "Fernbedienung",
-        "period": "2025",
+        "period": "November 2025",
         "description": "Ich habe Carbnb, ein Autovermietungssystem, in einem Hackathon-Team mit strukturierten Rollen (PM, UI/UX, Backend/Frontend) und kollaborativen Arbeitsabläufen entwickelt.",
         "highlights": [
           "Hackathon-Bau",

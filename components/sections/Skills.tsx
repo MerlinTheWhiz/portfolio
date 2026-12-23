@@ -101,7 +101,7 @@ const SkillsList = () => {
           {skillCategories.map(({ icon: Icon, title, skills }, index) => (
             <div
               key={index}
-              className="group p-6 rounded-2xl border bg-background border-border-default hover:shadow-accent-primary/10 hover:shadow-xl hover:border-accent-hover/40 transition-all duration-1000"
+              className="group p-6 rounded-2xl border bg-background border-border-default hover:shadow-accent-primary/10 hover:shadow-xl hover:border-accent-primary hover:ring-1 hover:ring-accent-primary hover:ring-inset transition-all duration-1000"
             >
               <div className="flex items-center gap-3">
                 <div className="p-2.5 w-fit rounded-xl bg-accent-primary/10 group-hover:bg-accent-primary/20 transition-all duration-300">

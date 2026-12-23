@@ -209,6 +209,28 @@
           "Pillow",
           "Pyperclip"
         ]
+      },
+      "jobrynth": {
+        "title": "Jobrynth",
+        "description": "지원 현황을 추적하고, 맞는 채용 공고를 찾고, 이력서를 다듬어 다음 단계를 한곳에서 관리하는 구직 워크스페이스입니다.",
+        "category": "개인의",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
+      },
+      "corveo": {
+        "title": "Corveo",
+        "description": "도메인 사용 가능 여부와 미국 상표를 확인하고, 점수화된 보고서로 해당 비즈니스 이름을 사용할 수 있는지 알려 주는 이름 검사 도구입니다.",
+        "category": "고객",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Supabase"
+        ]
       }
     },
     "categoryTabs": {
@@ -244,23 +266,23 @@
     "description": "제 경력 전반에 걸친 최근 성장, 극복한 어려움, 그리고 달성한 주요 성과들을 시간 순서대로 정리해 보았습니다.",
     "entries": [
       {
-        "role": "프리랜서 소프트웨어 엔지니어",
-        "company": "프리랜서",
+        "role": "공동 창업자",
+        "company": "Xaendo",
         "location": "원격",
-        "period": "2023년 - 현재",
-        "description": "제품 UI부터 프로덕션 수준의 애플리케이션까지, 클라이언트를 위한 엔드투엔드 웹 솔루션을 제공합니다. 깔끔한 UX, 성능, 신뢰할 수 있는 엔지니어링에 집중합니다.",
+        "period": "2026년 11월 - 현재",
+        "description": "Xaendo를 공동 창업하여 아이디어와 엔지니어링부터 완성도 높고 사용하기 쉬운 경험까지 디지털 제품을 설계하고 구축하고 있습니다.",
         "highlights": [
-          "풀스택 개발",
-          "클라이언트 프로젝트",
-          "제품 UI",
-          "엔드투엔드 구축"
+          "디지털 제품",
+          "소프트웨어 솔루션",
+          "게임 개발",
+          "제품 엔지니어링"
         ]
       },
       {
         "role": "오픈 소스 기여자",
         "company": "Drips & GrantFox",
         "location": "원격",
-        "period": "2026년 - 현재",
+        "period": "2026년 1월 - 현재",
         "description": "Drips와 GrantFox를 통해 Stellar 오픈 소스 생태계에 기여하며, Rust와 Soroban 전문성을 활용해 스마트 컨트랙트, 도구, 개발자 중심 기능을 구축하고 개선하고 있습니다.",
         "highlights": [
           "Rust",
@@ -270,10 +292,23 @@
         ]
       },
       {
+        "role": "프리랜서 소프트웨어 엔지니어",
+        "company": "프리랜서",
+        "location": "원격",
+        "period": "2023년 8월 - 현재",
+        "description": "제품 UI부터 프로덕션 수준의 애플리케이션까지, 클라이언트를 위한 엔드투엔드 웹 솔루션을 제공합니다. 깔끔한 UX, 성능, 신뢰할 수 있는 엔지니어링에 집중합니다.",
+        "highlights": [
+          "풀스택 개발",
+          "클라이언트 프로젝트",
+          "제품 UI",
+          "엔드투엔드 구축"
+        ]
+      },
+      {
         "role": "프론트엔드 엔지니어",
         "company": "QAC 해커톤",
         "location": "원격",
-        "period": "2025",
+        "period": "2025년 11월",
         "description": "체계적인 역할 분담(PM, UI/UX, 백엔드/프론트엔드)과 협업 워크플로우를 통해 해커톤 팀에서 자동차 렌탈 시스템인 Carbnb를 개발했습니다.",
         "highlights": [
           "해커톤 빌드",

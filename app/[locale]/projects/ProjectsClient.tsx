@@ -7,6 +7,7 @@ import { LuGithub } from "react-icons/lu";
 import { Link } from "@/i18n/navigation";
 import { useState } from "react";
 import ProjectsThoughtAvatar from "@/components/ui/ProjectsThoughtAvatar";
+import ProjectScreenshot from "@/components/ui/ProjectScreenshot";
 import { useTranslations } from "next-intl";
 
 const projectIdMap: Record<number, string> = {
@@ -15,6 +16,8 @@ const projectIdMap: Record<number, string> = {
   3: "cleanSpark",
   4: "blackfrica",
   5: "passLock",
+  6: "jobrynth",
+  7: "corveo",
 };
 
 type FilterTab = "All" | ProjectCategory;
@@ -146,12 +149,12 @@ export default function ProjectsClient() {
               <div
                 key={project.id}
                 className="group relative rounded-3xl overflow-hidden border transition-all duration-500
-                         bg-background border-border-default hover:border-accent-primary/40 
-                          dark:hover:border-accent-primary/40 p-6"
+                         bg-background border-border-default hover:border-accent-primary hover:ring-1 hover:ring-accent-primary hover:ring-inset
+                          dark:hover:border-accent-primary p-6"
               >
                 <div className="aspect-10/5 overflow-hidden rounded-2xl mb-6">
-                  <Image
-                    src={project.image}
+                  <ProjectScreenshot
+                    project={project}
                     alt={tp(`items.${projectIdMap[project.id]}.title`)}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
@@ -183,14 +186,16 @@ export default function ProjectsClient() {
                     >
                       {t("viewProject")} <ArrowUpRight size={16} />
                     </a>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-2 rounded-full transition-colors bg-accent-primary/10 dark:bg-white/5 hover:bg-[#cfe5ff] dark:hover:bg-white/10"
-                    >
-                      <LuGithub size={18} className="text-text-muted" />
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-full transition-colors bg-accent-primary/10 dark:bg-white/5 hover:bg-[#cfe5ff] dark:hover:bg-white/10"
+                      >
+                        <LuGithub size={18} className="text-text-muted" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>

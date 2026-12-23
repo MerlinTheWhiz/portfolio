@@ -140,7 +140,7 @@ export default function ContactSection() {
                   href={href}
                   className="flex items-center gap-4 group"
                 >
-                  <div className="w-14 h-14 rounded-2xl border flex items-center justify-center transition-all duration-300 border-border-default group-hover:border-accent-primary/30 bg-[#dbeafe] dark:bg-background-card dark:group-hover:bg-accent-primary/5">
+                  <div className="w-14 h-14 rounded-2xl border flex items-center justify-center transition-all duration-300 border-border-default group-hover:border-accent-primary group-hover:ring-1 group-hover:ring-accent-primary group-hover:ring-inset bg-[#dbeafe] dark:bg-background-card dark:group-hover:bg-accent-primary/5">
                     <Icon className="w-6 h-6 transition-colors duration-300 text-text-muted group-hover:text-accent-primary" />
                   </div>
                   <div>
@@ -157,7 +157,7 @@ export default function ContactSection() {
             <a
               href="/resume.pdf"
               download
-              className="mt-12 inline-flex items-center gap-3 px-6 py-4 rounded-2xl border transition-all duration-300 group border-border-default hover:border-accent-primary/30 hover:bg-[#dbeafe] dark:hover:bg-background-card hover:scale-105"
+              className="mt-12 inline-flex items-center gap-3 px-6 py-4 rounded-2xl border transition-all duration-300 group border-border-default hover:border-accent-primary hover:ring-1 hover:ring-accent-primary hover:ring-inset hover:bg-[#dbeafe] dark:hover:bg-background-card hover:scale-105"
             >
               <span className="font-medium">{t("downloadResume")}</span>
               <ArrowUpRight className="w-5 h-5 transition-colors duration-300 text-text-muted group-hover:text-accent-primary" />

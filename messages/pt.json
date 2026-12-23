@@ -209,6 +209,28 @@
           "Pillow",
           "Pyperclip"
         ]
+      },
+      "jobrynth": {
+        "title": "Jobrynth",
+        "description": "Um espaço de busca de emprego que acompanha candidaturas, encontra vagas compatíveis e ajuda a adaptar o currículo para que cada próximo passo fique em um só lugar.",
+        "category": "Pessoal",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Framer Motion"
+        ]
+      },
+      "corveo": {
+        "title": "Corveo",
+        "description": "Um verificador de nomes de empresas que analisa a disponibilidade de domínios e marcas registradas nos EUA e devolve um relatório com pontuação para saber se um nome pode ser reivindicado.",
+        "category": "Cliente",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind",
+          "Supabase"
+        ]
       }
     },
     "categoryTabs": {
@@ -244,23 +266,23 @@
     "description": "Uma cronologia do meu crescimento recente, dos desafios superados e dos marcos alcançados ao longo da minha carreira.",
     "entries": [
       {
-        "role": "Engenheiro de Software Freelancer",
-        "company": "Autônomo",
+        "role": "Cofundador",
+        "company": "Xaendo",
         "location": "Remoto",
-        "period": "2023 - Presente",
-        "description": "Entrega de soluções web de ponta a ponta para clientes, da interface do produto a aplicações prontas para produção, com foco em UX limpa, performance e engenharia confiável.",
+        "period": "Novembro 2026 - Presente",
+        "description": "Cofundando a Xaendo para projetar e construir produtos digitais, da ideia e da engenharia até experiências polidas e utilizáveis.",
         "highlights": [
-          "Entrega Full-Stack",
-          "Projetos de Clientes",
-          "UI de Produto",
-          "Soluções Ponta a Ponta"
+          "Produtos Digitais",
+          "Soluções de Software",
+          "Desenvolvimento de Jogos",
+          "Engenharia de Produto"
         ]
       },
       {
         "role": "Contribuidor Open Source",
         "company": "Drips & GrantFox",
         "location": "Remoto",
-        "period": "2026 - Presente",
+        "period": "Janeiro 2026 - Presente",
         "description": "Contribuindo para o ecossistema open source da Stellar por meio do Drips e GrantFox, aplicando expertise em Rust e Soroban para construir e melhorar smart contracts, ferramentas e recursos voltados para desenvolvedores.",
         "highlights": [
           "Rust",
@@ -270,10 +292,23 @@
         ]
       },
       {
+        "role": "Engenheiro de Software Freelancer",
+        "company": "Autônomo",
+        "location": "Remoto",
+        "period": "Agosto 2023 - Presente",
+        "description": "Entrega de soluções web de ponta a ponta para clientes, da interface do produto a aplicações prontas para produção, com foco em UX limpa, performance e engenharia confiável.",
+        "highlights": [
+          "Entrega Full-Stack",
+          "Projetos de Clientes",
+          "UI de Produto",
+          "Soluções Ponta a Ponta"
+        ]
+      },
+      {
         "role": "Engenheiro Frontend",
         "company": "Hackathon QAC",
         "location": "Remoto",
-        "period": "2025",
+        "period": "Novembro 2025",
         "description": "Desenvolvi o Carbnb, um sistema de aluguel de carros, em uma equipe de hackathon com funções estruturadas (gerente de produto, UI/UX, backend/frontend) e fluxos de trabalho colaborativos.",
         "highlights": [
           "Hackathon Build",

@@ -19,7 +19,7 @@ const Highlights = () => {
         <div
           key={index}
           className="p-6 rounded-2xl border transition-colors duration-500 
-          bg-background-card border-border-default hover:border-accent-primary"
+          bg-background-card border-border-default hover:border-accent-primary hover:ring-1 hover:ring-accent-primary hover:ring-inset"
         >
           <Icon className="w-6 h-6 text-accent-primary mb-4" />
           <p className="text-3xl font-bold">

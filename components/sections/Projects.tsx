@@ -1,11 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { projects } from "@/lib/projects";
 import { ArrowUpRight } from "lucide-react";
 import { LuGithub } from "react-icons/lu";
 import ScrambleText from "@/components/ui/ScrambleText";
+import ProjectScreenshot from "@/components/ui/ProjectScreenshot";
 import { useTranslations, useLocale } from "next-intl";
 import { motion } from "framer-motion";
 
@@ -15,6 +15,8 @@ const ProjectIdMap: Record<number, string> = {
   3: "cleanSpark",
   4: "blackfrica",
   5: "passLock",
+  6: "jobrynth",
+  7: "corveo",
 };
 
 const Projects = () => {
@@ -48,12 +50,12 @@ const Projects = () => {
               <div
                 key={project.id}
                 className="group relative rounded-3xl overflow-hidden border transition-all duration-500
-                 bg-background-card border-border-default hover:border-accent-primary/40 
-                  dark:hover:border-accent-primary/40 p-6"
+                 bg-background-card border-border-default hover:border-accent-primary hover:ring-1 hover:ring-accent-primary hover:ring-inset
+                  dark:hover:border-accent-primary p-6"
               >
                 <div className="aspect-10/5 overflow-hidden rounded-2xl mb-6">
-                  <Image
-                    src={project.image}
+                  <ProjectScreenshot
+                    project={project}
                     alt={project.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
@@ -85,14 +87,16 @@ const Projects = () => {
                     >
                       {t("viewProject")} <ArrowUpRight size={16} />
                     </a>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-2 rounded-full transition-colors bg-[#dbeafe] dark:bg-white/5 hover:bg-[#cfe5ff] dark:hover:bg-white/10"
-                    >
-                      <LuGithub size={18} className="text-text-muted" />
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-full transition-colors bg-[#dbeafe] dark:bg-white/5 hover:bg-[#cfe5ff] dark:hover:bg-white/10"
+                      >
+                        <LuGithub size={18} className="text-text-muted" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
