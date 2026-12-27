@@ -188,7 +188,7 @@
       },
       "blackfrica": {
         "title": "Blackfrica",
-        "description": "Um mercado NFT com foco na cultura africana, que destaca a arte digital e os criadores locais, apresentando coleções selecionadas, integração perfeita com carteiras digitais e uma interface de usuário animada e envolvente.",
+        "description": "Landing page para um marketplace NFT de cultura africana, apresentando arte, moda e propriedade digital com letras ilustradas personalizadas. Feita para mostrar como uma landing page pode carregar uma identidade de marca completa.",
         "category": "Cliente",
         "tags": [
           "Next.js",

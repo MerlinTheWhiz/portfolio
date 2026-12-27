@@ -3,7 +3,6 @@ import portfolioDark from "@/public/portfolio-dark.png";
 import portfolioLight from "@/public/portfolio-light.png";
 import cleanspark from "@/public/cleanspark.png";
 import blackfricaDark from "@/public/blackfrica-dark.png";
-import blackfricaLight from "@/public/blackfrica-light.png";
 import passlock from "@/public/passlock.png";
 import jobrynthLight from "@/public/jobrynth-light.png";
 import jobrynthDark from "@/public/jobrynth-dark.png";
@@ -75,10 +74,8 @@ export const projects: Project[] = [
     id: 4,
     title: "Blackfrica",
     description:
-      "A culturally-driven NFT marketplace spotlighting African digital art and creators, featuring curated collections, seamless wallet integration, and immersive animated UI.",
+      "Landing page for an African culture NFT marketplace, presenting art, fashion, and digital ownership with custom illustrated lettering. Built to show how a landing page can carry a full brand identity.",
     image: blackfricaDark,
-    imageLight: blackfricaLight,
-    imageDark: blackfricaDark,
     tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion", "Web3"],
     link: "https://blackfrica.vercel.app/",
     github: "https://github.com/MerlinTheWhiz/Blackfrica",
