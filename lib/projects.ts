@@ -40,7 +40,7 @@ export const projects: Project[] = [
     image: jobrynthLight,
     imageLight: jobrynthLight,
     imageDark: jobrynthDark,
-    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
+    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion", "NestJS", "PostgreSQL"],
     link: "https://jobrynth.com/",
     featured: true,
     category: "Personal",

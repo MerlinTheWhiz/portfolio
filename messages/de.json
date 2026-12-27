@@ -218,7 +218,9 @@
           "Next.js",
           "TypeScript",
           "Tailwind",
-          "Framer Motion"
+          "Framer Motion",
+          "NestJS",
+          "PostgreSQL"
         ]
       },
       "corveo": {
